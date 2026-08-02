@@ -1,0 +1,16 @@
+House_ID,Location,Area_sqft,Bedrooms,Bathrooms,Age,Parking,Price
+1,Bangalore,1200,2,2,5,Yes,6500000
+2,Mysore,1500,3,2,10,No,7200000
+3,Hubli,,3,2,8,Yes,5800000
+4,Bangalore,1800,4,3,15,Yes,9500000
+5,Mangalore,1300,2,,7,No,6100000
+6,Bangalore,1200,2,2,5,Yes,6500000
+7,Mysore,1600,3,2,12,,7600000
+8,Hubli,1400,3,2,20,No,
+9,Mangalore,1100,2,1,3,Yes,5400000
+10,Bangalore,2000,4,3,25,Yes,10500000
+11,bangalore,1700,3,2,12,yes,8700000
+12, Mysore ,1550,3,2,9,No,7350000
+13,Hubli,NaN,2,1,6,Yes,5000000
+14,Mangalore,1450,3,2,,No,6900000
+15,Bangalore,1900,4,3,18,Yes,9800000
