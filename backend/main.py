@@ -11,7 +11,7 @@ app = FastAPI()
 #Give Permission to all ports
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000","https://ai-house-price-prediction-three.vercel.app/"],
+    allow_origins=["http://localhost:3000","https://ai-house-price-prediction-three.vercel.app"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
